@@ -33,6 +33,8 @@ mvn spring-boot:run
 The backend will start on port 8080 by default
 
 
+
+
 ## Frontend & Backend Integration
 
 This project has a React frontend (using Vite) and a Spring Boot backend.
